@@ -52,7 +52,7 @@ The video then plays and loops, scaled to fit the screen without cropping.
 - Each character takes its colour from the video, made a little richer and brighter
 - Characters near the cursor are pulled towards it and spring back smoothly
  
-### ⚪ Single Colour Mode (`ascii_video_mono.py`)
+### ⚪ Single Colour Mode (`ascii_video.py`)
 - One warm off-white colour, set by `COLOR`
 - No cursor effect, and the mouse pointer is hidden
  
@@ -94,7 +94,7 @@ python ascii_video2.py myvideo.mp4
 ```
 EYES/
 ├── ascii_video2.py        # Colour, with cursor effect
-├── ascii_video_mono.py    # Single colour
+├── ascii_video.py         # Single colour
 ├── eyes.mp4               # Your input video
 └── README.md              # This file
 ```
